@@ -11,7 +11,7 @@ The project is intended for educational purposes and does not represent a produc
 ## Dataset
 The dataset used in this project is a structured CSV file containing features suitable for classification. It is loaded and processed using the pandas library. Any missing values, inconsistencies, or formatting issues are handled during preprocessing.
 
-## Tools and Libraries
+## Libraries
 The project is implemented in Python using the following libraries:
 - pandas
 - numpy
@@ -29,6 +29,7 @@ The project is implemented in Python using the following libraries:
 1. Clone the repository:
 ```bash
 git clone https://github.com/petrospalis/ml_classification_project.git
+```
 3. Open the Jupyter Notebook
 4. Run the notebook cells sequentially
 
