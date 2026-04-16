@@ -26,10 +26,7 @@ The project is implemented in Python using the following libraries:
 - Evaluation: accuracy-based comparison and classification metrics
 
 ## How to Run
-1. Clone the repository:
-```bash
-git clone https://github.com/petrospalis/ml_classification_project.git
-```
+1. Clone the repository: git clone https://github.com/petrospalis/ml_classification_project.git
 3. Open the Jupyter Notebook
 4. Run the notebook cells sequentially
 
